@@ -1,0 +1,32 @@
+body {
+    display: grid;
+    height: 30vh;
+    margin: 0;
+
+    grid-template-rows: auto 1fr auto;
+}
+
+.page-header {
+    background-color: rgb(213, 140, 220);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 10px;
+}
+
+.main-article {
+    background-color: rgb(230, 230, 250);
+    padding: 20px; 
+}
+
+img{
+    float: left;
+    width: 150px;
+    height: 11vh;
+}
+
+.page-footer {
+    background-color: rgb(100, 100, 100);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
